@@ -1,16 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.1.0",
-                    "versionCode":  1,
-                    "files":  {
-                                  "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/android-0.1.0/NovaCam-0.1.0.apk",
-                                                    "sha256":  "029174730b56b36cd21cd54da5f6757e20b093b2cbee13059777ffe16887909c",
-                                                    "size":  55298164
-                                                }
-                              },
-                    "notes":  "Primeira versão do NovaCam para Android: câmera com lentes, zoom e lanterna, e o vínculo com o NovaCam do PC pelo QR Code."
-                },
     "windows":  {
                     "version":  "1.0.5",
                     "files":  {
@@ -21,5 +9,17 @@
                                           }
                               },
                     "notes":  "Novo: use a câmera do celular Android no NovaCam. Na aba Câmera, toque em Usar a câmera do celular e leia o QR Code com o app NovaCam do celular (mesmo Wi-Fi). As fotos ficam salvas no PC."
+                },
+    "android":  {
+                    "version":  "0.2.0",
+                    "versionCode":  2,
+                    "files":  {
+                                  "universal":  {
+                                                    "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/android-0.2.0/NovaCam-0.2.0.apk",
+                                                    "sha256":  "5d4e4c3871a37f2ed454a92c458e011ac38a474bc586f52091902ebf1b5d2b1c",
+                                                    "size":  145918026
+                                                }
+                              },
+                    "notes":  "Efeitos no celular: filtros, ajustes, desfoque e troca de fundo, emojis no rosto. Fotos salvas com os efeitos. Tela de vincular ao PC só com o leitor de QR. Requer Android 9 ou mais novo."
                 }
 }
