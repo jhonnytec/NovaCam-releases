@@ -1,0 +1,13 @@
+{
+    "windows":  {
+                    "version":  "1.0.0",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.0/NovaCam-Setup-1.0.0.exe",
+                                              "sha256":  "256e3a1d1cde5bce82d496c49d5d447c37b798c8a0b6b41fa4a704fe4400b3d1",
+                                              "size":  121891577
+                                          }
+                              },
+                    "notes":  "Primeira versão do NovaCam."
+                }
+}
