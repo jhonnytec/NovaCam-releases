@@ -9,5 +9,17 @@
                                           }
                               },
                     "notes":  "Desfoque sem atraso e com borda refinada pela placa de vídeo; contorno mais limpo nas mãos; coroa e emojis usam o mapa do rosto e não vão mais para a mão; cadeira vazia não pisca."
+                },
+    "android":  {
+                    "version":  "0.1.0",
+                    "versionCode":  1,
+                    "files":  {
+                                  "universal":  {
+                                                    "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/android-0.1.0/NovaCam-0.1.0.apk",
+                                                    "sha256":  "029174730b56b36cd21cd54da5f6757e20b093b2cbee13059777ffe16887909c",
+                                                    "size":  55298164
+                                                }
+                              },
+                    "notes":  "Primeira versão do NovaCam para Android: câmera com lentes, zoom e lanterna, e o vínculo com o NovaCam do PC pelo QR Code."
                 }
 }
