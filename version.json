@@ -1,13 +1,13 @@
 {
     "windows":  {
-                    "version":  "1.0.3",
+                    "version":  "1.0.4",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.3/NovaCam-Setup-1.0.3.exe",
-                                              "sha256":  "361acd3f191ad3a0f3896d42219a730405fa173dd085cd3fbb2c4aaab8727c99",
-                                              "size":  149339753
+                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.4/NovaCam-Setup-1.0.4.exe",
+                                              "sha256":  "964e9d7ccb933d9d1163c8662f618491cf62ea1867d60d353c66a95f003e04ad",
+                                              "size":  152368134
                                           }
                               },
-                    "notes":  "Tela cheia só com a imagem da câmera; detector de mãos no recorte do fundo (mãos levantadas ficam nítidas); imagem não congela mais quando a IA do fundo engasga."
+                    "notes":  "Desfoque sem atraso e com borda refinada pela placa de vídeo; contorno mais limpo nas mãos; coroa e emojis usam o mapa do rosto e não vão mais para a mão; cadeira vazia não pisca."
                 }
 }
