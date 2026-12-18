@@ -11,15 +11,15 @@
                     "notes":  "Novo: use a câmera do celular Android no NovaCam. Na aba Câmera, toque em Usar a câmera do celular e leia o QR Code com o app NovaCam do celular (mesmo Wi-Fi). As fotos ficam salvas no PC."
                 },
     "android":  {
-                    "version":  "0.2.3",
-                    "versionCode":  5,
+                    "version":  "0.2.4",
+                    "versionCode":  6,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/android-0.2.3/NovaCam-0.2.3.apk",
-                                                    "sha256":  "54754ff6e61f1d2663b37038e33a7c4da0ecd97e5fa03dc635e0b22a6d3e0c85",
-                                                    "size":  146049394
+                                                    "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/android-0.2.4/NovaCam-0.2.4.apk",
+                                                    "sha256":  "6501c4d0ca6abf3acdec5ba8f559f0234657b416cbb2ba807fa8fb0f28b9e691",
+                                                    "size":  146049470
                                                 }
                               },
-                    "notes":  "Aba Câmera nos efeitos: modos do próprio celular (retrato, noite, HDR, retoque), quando o aparelho libera. Desfoque do fundo sem auréola em volta da pessoa."
+                    "notes":  "Atualização do app refeita: o download continua de onde parou se a internet cair, não baixa duas vezes, segue sozinho depois de liberar a permissão e avisa quando terminar. No Android 12 ou mais novo as próximas versões instalam sem pedir confirmação."
                 }
 }
