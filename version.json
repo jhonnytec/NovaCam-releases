@@ -1,13 +1,13 @@
 {
     "windows":  {
-                    "version":  "1.0.1",
+                    "version":  "1.0.2",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.1/NovaCam-Setup-1.0.1.exe",
-                                              "sha256":  "3bc250303970e2520eacae1bb6e28b9b30786cea0fc3f35ee1b30960d52e768c",
-                                              "size":  128736532
+                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.2/NovaCam-Setup-1.0.2.exe",
+                                              "sha256":  "0e99bc7334489dd6f5acededf15b91cb67292ca8496eff7f0f91a3acf108465f",
+                                              "size":  143790381
                                           }
                               },
-                    "notes":  "Sobre, 24 filtros novos, desfoque de fundo, emojis no rosto e FPS estável."
+                    "notes":  "Recorte do fundo refeito: borda mais fina, sem tremido, tela fluida e a cadeira aparece junto."
                 }
 }
