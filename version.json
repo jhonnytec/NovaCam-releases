@@ -1,13 +1,13 @@
 {
     "windows":  {
-                    "version":  "1.0.0",
+                    "version":  "1.0.1",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.0/NovaCam-Setup-1.0.0.exe",
-                                              "sha256":  "256e3a1d1cde5bce82d496c49d5d447c37b798c8a0b6b41fa4a704fe4400b3d1",
-                                              "size":  121891577
+                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.1/NovaCam-Setup-1.0.1.exe",
+                                              "sha256":  "3bc250303970e2520eacae1bb6e28b9b30786cea0fc3f35ee1b30960d52e768c",
+                                              "size":  128736532
                                           }
                               },
-                    "notes":  "Primeira versão do NovaCam."
+                    "notes":  "Sobre, 24 filtros novos, desfoque de fundo, emojis no rosto e FPS estável."
                 }
 }
