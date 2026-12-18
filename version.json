@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.4",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.4/NovaCam-Setup-1.0.4.exe",
-                                              "sha256":  "964e9d7ccb933d9d1163c8662f618491cf62ea1867d60d353c66a95f003e04ad",
-                                              "size":  152368134
-                                          }
-                              },
-                    "notes":  "Desfoque sem atraso e com borda refinada pela placa de vídeo; contorno mais limpo nas mãos; coroa e emojis usam o mapa do rosto e não vão mais para a mão; cadeira vazia não pisca."
-                },
     "android":  {
                     "version":  "0.1.0",
                     "versionCode":  1,
@@ -21,5 +10,16 @@
                                                 }
                               },
                     "notes":  "Primeira versão do NovaCam para Android: câmera com lentes, zoom e lanterna, e o vínculo com o NovaCam do PC pelo QR Code."
+                },
+    "windows":  {
+                    "version":  "1.0.5",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaCam-releases/releases/download/windows-1.0.5/NovaCam-Setup-1.0.5.exe",
+                                              "sha256":  "6bb47ac7a5d3373158fcf5a88bcce8b73cd9ea982da722be20a9002bc3afe43e",
+                                              "size":  152636659
+                                          }
+                              },
+                    "notes":  "Novo: use a câmera do celular Android no NovaCam. Na aba Câmera, toque em Usar a câmera do celular e leia o QR Code com o app NovaCam do celular (mesmo Wi-Fi). As fotos ficam salvas no PC."
                 }
 }
